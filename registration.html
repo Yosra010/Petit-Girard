@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration - Petit Girard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<img src="images/logo.png" class="logo">
+<nav>
+<a href="index.html" data-key="home">Home</a>
+<a href="activities.html" data-key="activities">Activities</a>
+<a href="registration.html" data-key="registration">Registration</a>
+<a href="contact.html" data-key="contact">Contact</a>
+</nav>
+<div class="lang-switch">
+<button onclick="setLanguage('en')">EN</button>
+<button onclick="setLanguage('ar')">AR</button>
+<button onclick="setLanguage('fr')">FR</button>
+</div>
+</header>
+
+<section class="section">
+<h2 data-key="registerTitle">Registration Form</h2>
+<form class="form">
+<input type="text" placeholder="Child Name" required>
+<input type="number" placeholder="Child Age" required>
+<input type="text" placeholder="Parent Name" required>
+<input type="tel" placeholder="Phone Number" required>
+<input type="email" placeholder="Email Address" required>
+<textarea placeholder="Additional Notes"></textarea>
+<button type="submit">Submit</button>
+</form>
+</section>
+
+<footer><p>© 2026 Petit Girard Nursery</p></footer>
+<script src="js/lang.js"></script>
+</body>
+</html>
